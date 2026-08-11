@@ -43,5 +43,5 @@ userSchema.pre("save", async function () {
     const saltRounds = parseInt(process.env.BCRYPT_SALT_ROUNDS) || 10;
     this.password = await bcrypt.hash(this.password, saltRounds);
 });
-
+// hola otra vez
 export default mongoose.model("User", userSchema);

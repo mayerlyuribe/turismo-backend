@@ -24,5 +24,5 @@ const planSchema = new mongoose.Schema(
     },
     {timestamps:true}
 );
-
+// hola subete a git
 export default mongoose.model('plan', planSchema);

@@ -1,5 +1,5 @@
 import bcrypt from "bcryptjs";
-import User from "../models/User.js";
+import User from '../models/User.js';
 import { generarJWT } from "../middlewares/validar-jwt.js";
 
 export const register = async (req, res) => {
